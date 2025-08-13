@@ -1,0 +1,22 @@
+---
+title: "Delta Smelt Shiny App"
+output:
+  pdf_document: default
+  html_document:
+    df_print: paged
+urlcolor: blue
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, cache = FALSE)
+```
+```{r, echo=FALSE}
+library(rmarkdown)
+
+```
+
+[Delta Smelt Shiny App](https://felipecarrillo.shinyapps.io/Smelt/)
+
+[![Open Delta Smelt Shiny App](shiny.png)](https://felipecarrillo.shinyapps.io/Smelt/)
+
+
