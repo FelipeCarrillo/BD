@@ -1,0 +1,31 @@
+---
+title: |
+  | ![](fws.png)\hspace{1.5cm}\LARGE United States Department\hspace{1.5cm}![](bison.png)
+  | of the Interior \vspace{0.2in}
+  | \LARGE \underline{Delta Smelt Shiny App} \vspace{0.1in}
+subtitle: "| FISH AND WILDLIFE SERVICE\n| \\small San Francisco Bay\n| Delta Office\n|
+  956 Capitol Mall, 8-300\n| Sacramento, California 95825-1846  \n"
+header-includes: \usepackage{pdflscape} \usepackage{caption} \usepackage[T1]{fontenc}
+  \usepackage{booktabs}
+output:
+  pdf_document: default
+#output_dir: "C:/Users/fcarrillo/Desktop/DSIBM/Shiny Data Visualization/FinalShiny/DeltaSmelt/udemyDataUpload/Parks/BD/BD/inst/rmd"
+geometry: left=2cm,right=2cm,top=2cm,bottom=2cm
+#date: "`r format(Sys.time(), '%Y-%m-%d %H:%M:%S %Z')`"
+date: \small\color{blue} Last compiled on `r format(Sys.time(), '%Y-%m-%d %H:%M:%S %Z')`
+urlcolor: blue
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, cache = FALSE)
+```
+```{r, echo=FALSE}
+library(rmarkdown)
+
+```
+
+[Delta Smelt Shiny App](https://felipecarrillo.shinyapps.io/Smelt/)
+
+[![Open Delta Smelt Shiny App](shiny.png)](https://felipecarrillo.shinyapps.io/Smelt/)
+
+
