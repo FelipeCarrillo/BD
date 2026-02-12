@@ -92,6 +92,14 @@
 #' dim(salinity);head(salinity)
 "salinity"
 
+#' Shiny application
+#' @format shiny app to display Delta Smelt Releases:
+#' \describe{
+#'   \item{dat}{Dataset with Delta Smelt}
+#'   ...
+#' }
+"ds"
+
 #' Shapefile of the San Francisco Bay
 #'
 #' NOTE TO REMEMBER: This file was created from suisun_rio_vista.RDS and saved as
@@ -106,10 +114,6 @@
 #' }
 "sf_bay"
 
-#' Shiny application
-#' @format shiny app to display juvenile salmon outmigration:
-#' \describe{
-#'   \item{dat}{Dataset with juvenile salmon catch}
-#'   ...
-#' }
-"report"
+
+
+
