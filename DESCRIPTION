@@ -8,7 +8,7 @@ Description: This is my first package. It contains useful functions but the idea
 Encoding: UTF-8
 License: MIT + file LICENSE
 LazyData: true
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 Imports: tidyverse, tidyr, magrittr, ggplot2, dplyr, sf, DBI, DT, dbplyr, readxl, shiny, scales, Hmisc, leafem, leaflet, mapview, shinyWidgets,
     shinycssloaders, shinydashboard, shinyjs, shinythemes, lubridate, rmarkdown, GWalkR, conflicted, gridExtra
 Suggests: 

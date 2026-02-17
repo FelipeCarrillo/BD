@@ -2,7 +2,7 @@
 % Please edit documentation in R/ci_boot_sum.R
 \name{ci_boot_sum}
 \alias{ci_boot_sum}
-\title{Compute summed bootstrapped confidence intervals}
+\title{Compute single or multiple salmon runs of summed bootstrapped confidence intervals.}
 \arguments{
 \item{dat}{Dataset of juvenile or adult salmon.}
 
@@ -16,20 +16,26 @@
 Summed fish passage and confidence intervals on the sum.
 }
 \description{
-Compute summed bootstrapped confidence intervals
+Compute single or multiple salmon runs of summed bootstrapped confidence intervals.
 }
 \examples{
 library(BD)
 library(tidyverse)
+library(readxl)
 
-data(fish)
-salmon <- dplyr::filter(fish, wk < 6)
-salmon
+my_wd <- system.file("examples", package = "BD")
+setwd(my_wd)
+
+# The salmonRuns excel file contains all the salmon runs used to calculate bootstrapped confidence intervals.
+#Will extract 2 runs for this example.
+winter <- read_excel('SalmonRuns.xlsx', "winter")
+fall <- read_excel('SalmonRuns.xlsx', "fall")
+both <-rbind(winter,fall)
+
 
 #Estimate daily mean passage for weeks that contain NA
 
-salmon <- salmon \%>\% group_by(wk) \%>\% mutate(wk_days = length(wk))
-salmon <- salmon \%>\% group_by(wk_days, year, month, wk) \%>\%
+salmon <- both \%>\% group_by(run, year, month, wk) \%>\%
 reframe(pd = round(if_else(is.na(pd),mean(pd, na.rm=TRUE),pd))) \%>\%
 arrange(wk) \%>\% data.frame()
  salmon
